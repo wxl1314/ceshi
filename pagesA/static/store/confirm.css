@@ -1,0 +1,372 @@
+page {
+	background: linear-gradient(180deg, #E6F0F9 0%, #F3F4F8 100%);
+}
+
+.show_main_box {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.show_main_list_box {
+	width: 710rpx;
+	/* height: 600rpx; */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background: #FFFFFF;
+	box-shadow: 0rpx 0rpx 8rpx 1rpx rgba(0, 0, 0, 0.04);
+	border-radius: 12rpx;
+	margin-top: 60rpx;
+
+}
+
+.show_main_item_box {
+	width: 658rpx;
+	display: flex;
+	align-items: center;
+	margin-top: 30rpx;
+	justify-content: space-between;
+}
+
+.show_main_item_box>image {
+	width: 200rpx;
+	height: 200rpx;
+}
+
+.show_body_main_box {
+	width: 430rpx;
+	height: 200rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.show_goods_top_box {
+	display: flex;
+	flex-direction: column;
+}
+
+.show_goods_name_box {
+	color: #2C2C2D;
+	font-size: 28rpx;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.show_norms_name_box {
+	color: #999999;
+	font-size: 28rpx;
+	margin-top: 6rpx;
+}
+
+.show_goods_price_box {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.show_goods_num_text {
+	color: #909399;
+	font-size: 26rpx;
+}
+
+.show_goods_price_text {
+	color: #606266;
+	font-size: 32rpx;
+}
+
+.show_goods_price_text>text {
+	font-size: 26rpx;
+}
+
+.show_total_main_box {
+	width: 658rpx;
+	height: 130rpx;
+	margin-top: 30rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-top: 1rpx solid #E5E5E5;
+}
+
+.show_total_title_box {
+	color: #909399;
+	font-size: 28rpx;
+}
+.show_total_text_box{
+	color: #303133;
+	font-size: 36rpx;
+}
+.show_total_text_box>text{
+	font-size: 26rpx;
+}
+.show_coupon_main_box{
+	width: 710rpx;
+	height: 171rpx;
+	background: #FFFFFF;
+	margin-top: 20rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-evenly;
+	box-shadow: 0rpx 0rpx 8rpx 1rpx rgba(0,0,0,0.04);
+	border-radius: 12rpx;
+}
+.show_coupon_item_box{
+	width: 658rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.show_coupon_item_left{
+	color: #303133;
+	font-size: 30rpx;
+}
+.show_coupon_item_right{
+	color: #FF5040;
+	font-size: 34rpx;
+}
+.active_coupon_item_left{
+	color: #FF5040;
+	font-size: 28rpx;
+}
+.show_coupon_item_box>image{
+	width: 10rpx;
+	height: 18rpx;
+}
+.show_yue_main_box{
+	width: 710rpx;
+	height: 170rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-evenly;
+	background: #FFFFFF;
+	box-shadow: 0rpx 0rpx 8rpx 1rpx rgba(0,0,0,0.04);
+	border-radius: 12rpx;
+	margin-top: 20rpx;
+}
+.yue_coupon_item_box{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.yue_title_box{
+	color: #FF5040;
+	font-size: 34rpx;
+}
+.yue_body_box{
+	display: flex;
+	align-items: center;
+}
+.yue_body_text{
+	color: #909399;
+	font-size: 28rpx;
+	margin-right: 30rpx;
+}
+.yue_body_box>image{
+	width: 36rpx;
+	height: 36rpx;
+}
+.show_main_btm_box{
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	z-index: 999;
+	width: 100%;
+	height: 130rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #FFFFFF;
+	box-shadow: inset 0rpx 1rpx 0rpx 1rpx rgba(0,0,0,0.1);
+	border-radius: 0rpx 0rpx 0rpx 0rpx;
+}
+.show_btm_left_box{
+	margin-left: 26rpx;
+	color: #FF5040;
+	font-size: 36rpx;
+}
+.show_btm_left_box>text{
+	font-size: 26rpx;
+}
+.show_btm_btn_box{
+	color: #FFFFFF;
+	width: 220rpx;
+	height: 88rpx;
+	font-size: 30rpx;
+	line-height: 88rpx;
+	text-align: center;
+	background: #00A2E9;
+	border-radius: 8rpx;
+	margin-right: 26rpx;
+}
+.show_coupon_popup_box{
+	position: relative;
+	width: 100%;
+	height: 876rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background: #FFFFFF;
+	border-radius: 20rpx 20rpx 0rpx 0rpx;
+}
+.show_coupon_header_box{
+	width: 690rpx;
+	display: flex;
+	align-items: center;
+	margin-top: 36rpx;
+	justify-content: space-between;
+}
+.show_coupon_title_box{
+	color: #262424;
+	font-size: 32rpx;
+}
+.show_coupon_header_box>image{
+	width: 48rpx;
+	height: 48rpx;
+}
+.show_coupon_body_box{
+	width: 100%;
+	height: 560rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 20rpx;
+	/* height: 200rpx; */
+}
+.show_coupon_list_box{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 48rpx;
+}
+.show_item_box{
+	width:690rpx;
+	height: 170rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background-size: 100% 100%;
+}
+.show_item_left_box{
+	width: 190rpx;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.show_item_left_top{
+	display: flex;
+	align-items: baseline;
+	justify-content: center;
+}
+.show_item_amount_box{
+	color: #915435;
+	font-size: 64rpx;
+	font-weight: bold;
+}
+.show_item_amount_unit{
+	color: #915435;
+	font-size: 26rpx;
+}
+.show_item_left_btm{
+	color: #915435;
+	font-size: 26rpx;
+}
+.show_item_right_box{
+	width: calc(100% - 190rpx);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.show_item_body_box{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.show_item_right_box>image{
+	width: 36rpx;
+	height: 36rpx;
+	margin-right: 30rpx;
+}
+.show_item_title_box{
+	color: #2C2C2D;
+	font-size: 32rpx;
+}
+.show_item_date_box{
+	color: #999999;
+	font-size: 26rpx;
+	margin-top: 22rpx;
+}
+.show_coupon_btn_box{
+	color:#ffffff;
+	width: 690rpx;
+	height: 100rpx;
+	position: absolute;
+	bottom: 40rpx;
+	text-align: center;
+	line-height: 100rpx;
+	background: #00A2E9;
+	border-radius: 10rpx;
+}
+.show_pay_main_box{
+	position: relative;
+	width: 100%;
+	height: 668rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	background: #FFFFFF;
+	border-radius: 20rpx 20rpx 0rpx 0rpx;
+}
+.show_pay_header_box>image{
+	position: absolute;
+	top: 40rpx;
+	left: 34rpx;
+	width: 26rpx;
+	height: 26rpx;
+}
+.show_pay_title_box{
+	color: #333333;
+	font-size: 34rpx;
+	margin-top: 40rpx;
+}
+.show_pay_body_box{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.show_pay_body_box>image{
+	width: 268rpx;
+	height: 68rpx;
+}
+.show_pay_text_box{
+	color: #999999;
+	font-size: 28rpx;
+}
+.show_pay_text_box>text{
+	color: #FF5951;
+	font-size: 60rpx;
+}
+.show_pay_btn_box{
+	color: #ffffff;
+	width: 690rpx;
+	height: 100rpx;
+	line-height: 100rpx;
+	text-align: center;
+	font-size: 30rpx;
+	background: #00A2E9;
+	margin-bottom: 40rpx;
+	border-radius: 10rpx;
+}

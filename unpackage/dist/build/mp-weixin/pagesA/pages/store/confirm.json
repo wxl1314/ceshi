@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "订单结算",
+  "navigationBarBackgroundColor": "#E7F0F9",
+  "usingComponents": {
+    "u-popup": "/uni_modules/uview-ui/components/u-popup/u-popup"
+  }
+}

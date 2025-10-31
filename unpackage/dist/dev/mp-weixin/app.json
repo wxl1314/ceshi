@@ -1,0 +1,74 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pagesA/pages/activity/index",
+    "pages/store/store",
+    "pages/tree/tree",
+    "pages/my/my",
+    "pagesA/pages/store/cate",
+    "pagesA/pages/activity/detail",
+    "pagesA/pages/activity/write",
+    "pagesA/pages/store/detail",
+    "pagesA/pages/store/cart",
+    "pages/login/login",
+    "pagesA/pages/store/confirm",
+    "pagesA/pages/order/list",
+    "pagesA/pages/order/detail",
+    "pagesA/pages/order/refund",
+    "pagesA/pages/coupon/index",
+    "pagesA/pages/my/commission",
+    "pagesA/pages/my/withdraw",
+    "pagesA/pages/my/details",
+    "pagesA/pages/article/list",
+    "pagesA/pages/exchange/list",
+    "pagesA/pages/exchange/record",
+    "pagesA/pages/subscribe/index",
+    "pagesA/pages/subscribe/list",
+    "pagesA/pages/report/index",
+    "pagesA/pages/exchange/my",
+    "pagesA/pages/my/info",
+    "pagesA/pages/article/detail",
+    "pagesA/pages/coupon/receive",
+    "pagesA/pages/exchange/goods",
+    "pagesA/pages/subscribe/detail"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "科普苑",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "backgroundColor": "#F3F3F3",
+    "selectedColor": "#00A2E9",
+    "color": "#666666",
+    "list": [
+      {
+        "iconPath": "/static/icon/tb1.png",
+        "selectedIconPath": "/static/icon/tb01.png",
+        "text": "首页",
+        "pagePath": "pages/index/index"
+      },
+      {
+        "iconPath": "/static/icon/tb2.png",
+        "selectedIconPath": "/static/icon/tb02.png",
+        "text": "商城",
+        "pagePath": "pages/store/store"
+      },
+      {
+        "iconPath": "/static/icon/tb3.png",
+        "selectedIconPath": "/static/icon/tb03.png",
+        "text": "打卡",
+        "pagePath": "pages/tree/tree"
+      },
+      {
+        "iconPath": "/static/icon/tb4.png",
+        "selectedIconPath": "/static/icon/tb04.png",
+        "text": "我的",
+        "pagePath": "pages/my/my"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

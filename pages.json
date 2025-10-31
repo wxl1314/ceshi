@@ -1,0 +1,261 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/activity/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/store/store",
+			"style": {
+				"navigationBarTitleText": "商城",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pages/tree/tree",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/store/cate",
+			"style": {
+				"navigationBarTitleText": "商品分类",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+
+		{
+			"path": "pagesA/pages/activity/detail",
+			"style": {
+				"navigationBarTitleText": "活动详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/activity/write",
+			"style": {
+				"navigationBarTitleText": "报名信息",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/store/detail",
+			"style": {
+				"navigationBarTitleText": "商品详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/store/cart",
+			"style": {
+				"navigationBarTitleText": "购物车",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/store/confirm",
+			"style": {
+				"navigationBarTitleText": "订单结算",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pagesA/pages/order/list",
+			"style": {
+				"navigationBarTitleText": "订单列表",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/order/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pagesA/pages/order/refund",
+			"style": {
+				"navigationBarTitleText": "申请退款",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pagesA/pages/coupon/index",
+			"style": {
+				"navigationBarTitleText": "优惠券",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/my/commission",
+			"style": {
+				"navigationBarTitleText": "佣金",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/my/withdraw",
+			"style": {
+				"navigationBarTitleText": "提现消费记录",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pagesA/pages/my/details",
+			"style": {
+				"navigationBarTitleText": "佣金订单详情",
+				"navigationBarBackgroundColor": "#E7F0F9"
+			}
+		},
+		{
+			"path": "pagesA/pages/article/list",
+			"style": {
+				"navigationBarTitleText": "文章列表",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/exchange/list",
+			"style": {
+				"navigationBarTitleText": "能量兑换",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/exchange/record",
+			"style": {
+				"navigationBarTitleText": "兑换记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/subscribe/index",
+			"style": {
+				"navigationBarTitleText": "预约",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/subscribe/list",
+			"style": {
+				"navigationBarTitleText": "预约记录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/report/index",
+			"style": {
+				"navigationBarTitleText": "口腔健康报告",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/exchange/my",
+			"style": {
+				"navigationBarTitleText": "我的能量",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pagesA/pages/my/info",
+			"style": {
+				"navigationBarTitleText": "个人信息"
+
+			}
+		},
+		{
+			"path": "pagesA/pages/article/detail",
+			"style": {
+				"navigationBarTitleText": "文章详情",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		},
+		{
+			"path": "pagesA/pages/coupon/receive",
+			"style": {
+				"navigationBarTitleText": "领券中心",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		}, {
+			"path": "pagesA/pages/exchange/goods",
+			"style": {
+				"navigationBarTitleText": "商品详情",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path" : "pagesA/pages/subscribe/detail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "参观记录",
+				"navigationBarBackgroundColor": "#ffffff"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "科普苑",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"backgroundColor": "#F3F3F3",
+		"selectedColor": "#00A2E9",
+		"color": "#666666",
+		"list": [{
+				"iconPath": "/static/icon/tb1.png",
+				"selectedIconPath": "/static/icon/tb01.png",
+				"text": "首页",
+				"pagePath": "pages/index/index"
+			},
+			{
+				"iconPath": "/static/icon/tb2.png",
+				"selectedIconPath": "/static/icon/tb02.png",
+				"text": "商城",
+				"pagePath": "pages/store/store"
+			},
+			{
+				"iconPath": "/static/icon/tb3.png",
+				"selectedIconPath": "/static/icon/tb03.png",
+				"text": "打卡",
+				"pagePath": "pages/tree/tree"
+			},
+			{
+				"iconPath": "/static/icon/tb4.png",
+				"selectedIconPath": "/static/icon/tb04.png",
+				"text": "我的",
+				"pagePath": "pages/my/my"
+			}
+		]
+	},
+	"uniIdRouter": {}
+
+}

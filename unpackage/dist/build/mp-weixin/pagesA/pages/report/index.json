@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "口腔健康报告",
+  "navigationBarBackgroundColor": "#ffffff",
+  "usingComponents": {
+    "u-loadmore": "/uni_modules/uview-ui/components/u-loadmore/u-loadmore"
+  }
+}

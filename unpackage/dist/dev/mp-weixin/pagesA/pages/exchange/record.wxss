@@ -1,0 +1,122 @@
+page{
+	background-color:#F3F4F8;
+}
+.show_main_box{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.show_header_main_box{
+	width: 100%;
+	height: 658rpx;
+	z-index: 1;
+	pointer-events: none; /* 允许点击穿透 */
+	background: linear-gradient( 180deg, #CCE1B5 0%, #F3F4F8 100%);
+}
+.show_main_area_box{
+	z-index: 2;
+	margin-top: -472rpx;
+}
+.show_main_area_box>image{
+	width: 710rpx;
+	height: auto;
+}
+.show_main_list_box{
+	width: 710rpx;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 22rpx;
+}
+.show_main_item_box{
+	width: 710rpx;
+	/* height: 390rpx; */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background: #FFFFFF;
+	border-radius: 12rpx;
+	margin-bottom: 20rpx;
+}
+.show_item_header_box{
+	width: 658rpx;
+	height: 70rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.show_item_order_num{
+	color: #999999;
+	font-size: 24rpx;
+}
+.show_item_order_status{
+	color: #999999;
+	font-size: 24rpx;
+}
+.active_item_order_status{
+	color: #FF5040;
+}
+.show_goods_main_box{
+	width: 658rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.show_goods_main_box>image{
+	width: 200rpx;
+	height: 200rpx;
+	border-radius: 10rpx;
+}
+.show_goods_info_box{
+	width: 446rpx;
+	height: 200rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.show_goods_info_top{
+}
+.show_goods_name_box{
+	color: #323233;
+	font-size: 28rpx;
+	margin-top: 10rpx;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.show_goods_price_box{
+	color: #999999;
+	font-size: 28rpx;
+}
+.show_goods_info_btm{
+	color: #2A2A2A;
+	font-size: 24rpx;
+}
+.show_goods_info_btm>text{
+	color: #FFA70E;
+	font-size: 36rpx;
+	font-weight: bold;
+	margin-left: 10rpx;
+}
+.show_order_time_box{
+	color: #999999;
+	width: 658rpx;
+	/* height: 90rpx; */
+	/* display: flex; */
+	/* align-items: center; */
+	/* justify-content: space-between; */
+	font-size: 24rpx;
+	margin-top: 30rpx;
+	padding-top: 30rpx;
+	border-top: 1rpx solid #EEEEEE;
+}
+.show_order_time_right{
+	margin-top: 10rpx;
+}
+.show_order_time_left:last-child{
+	margin-bottom: 30rpx;
+}
+

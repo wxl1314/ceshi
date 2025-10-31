@@ -1,0 +1,1 @@
+<view class="show_main_box"><image class="show_icon_box" src="{{$root.g0}}" mode="widthFix"></image><button class="show_btn_box" style="{{'background-image:'+('url('+$root.g1+')')+';'}}" hover-class="none" open-type="getPhoneNumber" data-event-opts="{{[['getphonenumber',[['getPhoneNumber',['$event']]]]]}}" bindgetphonenumber="__e"></button></view>

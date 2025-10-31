@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "报名信息",
+  "navigationBarBackgroundColor": "#ffffff",
+  "usingComponents": {
+    "u-datetime-picker": "/uni_modules/uview-ui/components/u-datetime-picker/u-datetime-picker"
+  }
+}
